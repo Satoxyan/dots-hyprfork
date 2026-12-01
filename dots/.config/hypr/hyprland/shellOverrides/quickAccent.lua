@@ -33,8 +33,8 @@ hl.define_submap("quick-accent", function()
         end)
     end
 
-    hl.bind("ALT + Left", call("prev"))
-    hl.bind("ALT + Right", call("next"))
+    hl.bind("ALT + Left", call("prev"), { repeating = true })
+    hl.bind("ALT + Right", call("next"), { repeating = true })
     hl.bind("ALT + Escape", function()
         hl.dispatch(call("cancel"))
         hl.dispatch(hl.dsp.submap("reset"))
