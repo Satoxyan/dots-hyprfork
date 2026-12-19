@@ -47,6 +47,12 @@ input_path = '~/.config/matugen/templates/aurora/theme-dark.toml'
 input_path_modes = { light = '~/.config/matugen/templates/aurora/theme-light.toml', dark = '~/.config/matugen/templates/aurora/theme-dark.toml' }
 output_path = '~/.config/steaminrust/themes/matugen/theme.toml'
 
+[templates.rscode]
+input_path = '~/.config/matugen/templates/rscode/colors-dark.json'
+input_path_modes = { light = '~/.config/matugen/templates/rscode/colors-light.json', dark = '~/.config/matugen/templates/rscode/colors-dark.json' }
+output_path = '~/.local/state/quickshell/user/generated/rscode-colors.json'
+post_hook = "bash \"$HOME/.config/matugen/templates/rscode/sync_rscode_theme.sh\""
+
 [templates.kde_colors]
 input_path = '~/.config/matugen/templates/kde/color.txt'
 output_path = '~/.local/state/quickshell/user/generated/color.txt'

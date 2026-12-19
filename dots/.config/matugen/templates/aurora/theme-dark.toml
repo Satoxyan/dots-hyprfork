@@ -25,9 +25,8 @@ accent_2 = "{{colors.tertiary.default.hex}}"
 on_accent = "{{colors.on_primary.default.hex}}"
 
 play = "{{colors.primary.default.hex}}"
-online = "{{colors.tertiary.default.hex}}"
+online = "{{colors.primary.default.hex}}"
 in_game = "{{colors.secondary.default.hex}}"
 away = "{{colors.tertiary.default.hex}}"
 danger = "{{colors.error.default.hex}}"
-# Aurora hardcodes the discount text colour to bright lime; keep the badge dark.
 discount = "{{colors.primary_container.default.hex}}"
