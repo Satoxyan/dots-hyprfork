@@ -42,6 +42,11 @@ input_path = '~/.config/matugen/templates/colors.json'
 output_path = '~/.local/state/quickshell/user/generated/yapfast-colors.json'
 post_hook = "bash -c 'for s in \"$HOME/.config/quickshell/expressive-pC/scripts/colors/sync_yapfast_theme.sh\" \"$HOME/.config/quickshell/ii/scripts/colors/sync_yapfast_theme.sh\"; do if [ -x \"$s\" ]; then exec \"$s\"; fi; done'"
 
+[templates.aurora]
+input_path = '~/.config/matugen/templates/aurora/theme-dark.toml'
+input_path_modes = { light = '~/.config/matugen/templates/aurora/theme-light.toml', dark = '~/.config/matugen/templates/aurora/theme-dark.toml' }
+output_path = '~/.config/steaminrust/themes/matugen/theme.toml'
+
 [templates.kde_colors]
 input_path = '~/.config/matugen/templates/kde/color.txt'
 output_path = '~/.local/state/quickshell/user/generated/color.txt'
