@@ -40,7 +40,7 @@ output_path = '~/.config/btop/themes/matugen.theme'
 [templates.yapfast]
 input_path = '~/.config/matugen/templates/colors.json'
 output_path = '~/.local/state/quickshell/user/generated/yapfast-colors.json'
-post_hook = "bash -c 'for s in \"$HOME/.config/quickshell/expressive-pC/scripts/colors/sync_yapfast_theme.sh\" \"$HOME/.config/quickshell/ii/scripts/colors/sync_yapfast_theme.sh\"; do if [ -x \"$s\" ]; then exec \"$s\"; fi; done'"
+post_hook = "bash \"$HOME/.config/matugen/templates/yapfast/sync_yapfast_theme.sh\""
 
 [templates.aurora]
 input_path = '~/.config/matugen/templates/aurora/theme-dark.toml'
