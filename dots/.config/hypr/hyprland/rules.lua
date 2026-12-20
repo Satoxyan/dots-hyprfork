@@ -68,6 +68,7 @@ hl.window_rule({match = {title = "^(Copying — Dolphin)$" }, move = {40, 80}})
 -- Ignore app maximize requests so restored window states do not override tiling.
 hl.window_rule({match = {class = ".*" }, suppress_event = "maximize"})
 hl.window_rule({match = {class = "^dev\\.warp\\.Warp$" }, tile = true})
+hl.window_rule({match = {class = "^com\\.rokartur\\.rscode$" }, tile = true})
 
 -- Picture-in-Picture
 hl.window_rule({match = {title = "^([Pp]icture[-\\s]?[Ii]n[-\\s]?[Pp]icture)(.*)$" }, float = true})
